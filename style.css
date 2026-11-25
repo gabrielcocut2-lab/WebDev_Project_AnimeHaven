@@ -1,8 +1,7 @@
 body {
     background-color: black;
     font-family: 'Courier New', Courier, monospace;
-    font-size: medium;
-
+    font-size: 200px;
     /*.dark-Mode {
         background-color: black;
         color: white
@@ -36,9 +35,38 @@ body {
     padding-left: 15vw;
 }
 
-#ButtonBorder {
+#Button {
     border-width: 0.5vw;
     border-color: yellow;
+}
+
+#Button:hover {
+    background-color: red;
+    border-color: beige;
+    color: white;
+}
+
+#Button:active + div > div {
+    width: 75vw;
+    background-color: green;
+}
+
+#ProgressBar {
+    background-color: white;
+    width: 75vw;
+    height: 3vh;
+}
+
+#childBar {
+    background-color: red;
+    width: 0vw;
+    height: 3vh;
+    transition: width 4s ease 0.2s, background-color 4s ease 0.2s;
+}
+
+.container {
+    display: flex;
+    margin: auto;
 }
 
 #NewReleases p {
@@ -56,4 +84,40 @@ body {
     height: 75vh;
     padding-left: 35vw;
     margin-top: 10vh;
+}
+
+@media only screen and (max-width: 600px) {
+    body{
+        font-size: 500%;
+    }
+}
+
+@media only screen and (min-width: 600px) {
+    body{
+        font-size: 500%;
+    }
+}
+
+@media only screen and (min-width: 768px) {
+    body{
+        font-size: 100%;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    body{
+        font-size: 100%;
+    }
+}
+
+@media only screen and (min-width: 992px) {
+    body{
+        font-size: 100%;
+    }
+}
+
+@media only screen and (min-width: 1200px) {
+    body{
+        font-size: 100%;
+    }
 }

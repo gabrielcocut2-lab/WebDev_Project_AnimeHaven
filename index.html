@@ -3,6 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <title>Anime Haven</title>
+        <meta name="viewport" content="width = device - width, initial - scale = 1">
         <link rel="stylesheet" href="style.css" />
         
         <style>
@@ -26,9 +27,9 @@
 }
         </style>
     </head>
-    <body class="light-Mode">
+    <body>
         <main>
-            <h1 style="color: #39a6ad; text-align: center;;">Anime Haven</h1>
+            <h1 style="color: #39a6ad; text-align: center;">Anime Haven</h1>
             <button id="darkModeButton">Dark Mode</button>
             <button id="lightModeButton">Light Mode</button>
             <h2 style="color: rgb(199, 164, 40); text-align: center;">Welcome to the World's Best Anime Website on the Internet</h2>
@@ -36,7 +37,11 @@
             <img id="AnimePhoto" src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Anime photo">
             <p style="text-align: center;">Photo by Dex Ezekiel on Unsplash</p>
 
-            <button id="ButtonBorder">Click if you like the photo</button>
+            <button id="Button"; class='container'>Click if you like the photo</button>
+
+            <div id="ProgressBar"; class='container'>
+                <div id="childBar"></div>
+            </div>
             
             <h3><em>New Releases</em></h3>
             <details id="NewReleases">
@@ -50,7 +55,7 @@
 
             <p><a style="color: white"; href="about.html">Go to About Page</a></p>
 
-            <script src="js/main.js"></script>
+            <script src="main.js"></script>
         </main>
     </body>
 </html>
