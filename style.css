@@ -13,6 +13,15 @@ body {
     }*/
 }
 
+#ContactBody{
+    background-image: url(https://imgs.search.brave.com/C4qYXqsRQjHbumJtUk7i_3OaJPRwE8vISBArI_0J3l0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9lZm9y/bXMuY29tL2ltYWdl/cy8yMDE4LzAzL0Vt/cGxveW1lbnQtSm9i/LUFwcGxpY2F0aW9u/LnBuZw); 
+    background-size: cover;
+}
+
+#feedback {
+    resize: none;
+}
+
 #darkModeButton {
     position: fixed;
 
